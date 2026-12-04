@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>College Event - Performance Optimized</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background-color: rgb(199, 58, 26);
+            color: white;
+            text-align: center;
+            padding: 30px 10px;
+        }
+
+        nav {
+            background-color: black;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        main {
+            width: 90%;
+            margin: 20px auto;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .gallery img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .event {
+            border: 1px solid gray;
+            padding: 15px;
+            margin: 10px;
+        }
+
+        video {
+            max-width: 100%;
+            height: auto;
+        }
+
+        audio {
+            max-width: 100%;
+        }
+
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Tablet */
+        @media screen and (max-width: 900px) {
+            .gallery img {
+                width: 45%;
+                height: auto;
+            }
+
+            main {
+                width: 95%;
+            }
+        }
+
+        /* Mobile */
+        @media screen and (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+
+            .gallery {
+                flex-direction: column;
+            }
+
+            .gallery img {
+                width: 100%;
+                height: auto;
+            }
+
+            section {
+                padding: 15px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>College Annual Fest 2026</h1>
+        <p>Technology, Culture and Entertainment</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#media">Media</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="home">
+
+            <h2>Welcome to the Annual College Fest</h2>
+
+            <p>
+                Join us for a celebration filled with technical events,
+                cultural activities, competitions and entertainment.
+            </p>
+
+        </section>
+
+        <section id="events">
+
+            <h2>Upcoming Events</h2>
+
+            <div class="event">
+                <h3>Web Development Competition</h3>
+                <p>Date: 15 October 2026</p>
+            </div>
+
+            <div class="event">
+                <h3>Code Challenge</h3>
+                <p>Date: 16 October 2026</p>
+            </div>
+
+            <div class="event">
+                <h3>Cultural Night</h3>
+                <p>Date: 17 October 2026</p>
+            </div>
+
+        </section>
+
+        <section id="gallery">
+
+            <h2>Event Gallery</h2>
+
+            <
+             <picture>
+          <source type="image/webp" srcset="https://picsum.photos/id/1/400/250.webp 400w, https://picsum.photos/id/1/800/500.webp 800w" sizes="(max-width:600px) 100vw, 33vw">
+          <img src="https://picsum.photos/id/1/400/250.jpg" width="400" height="250" alt="Hackathon participants coding" fetchpriority="high">
+        </picture>
+        <div><h3>Hackathon</h3><p>24-hour coding challenge.</p></div>
+      </article>
+      <article class="card">
+        <picture>
+          <source type="image/webp" srcset="https://picsum.photos/id/20/400/250.webp 400w, https://picsum.photos/id/20/800/500.webp 800w" sizes="(max-width:600px) 100vw, 33vw">
+          <img src="https://picsum.photos/id/20/400/250.jpg" width="400" height="250" alt="Robotics workshop" loading="lazy" decoding="async">
+        </picture>
+        <div><h3>Robotics</h3><p>Build and battle bots.</p></div>
+      </article>
+      <article class="card">
+        <picture>
+          <source type="image/webp" srcset="https://picsum.photos/id/60/400/250.webp 400w, https://picsum.photos/id/60/800/500.webp 800w" sizes="(max-width:600px) 100vw, 33vw">
+          <img src="https://picsum.photos/id/60/400/250.jpg" width="400" height="250" alt="Cultural night stage" loading="lazy" decoding="async">
+        </picture>
+
+        </section>
+
+        <section id="media">
+
+            <h2>Event Video</h2>
+
+            <video controls
+                  
+    <h2 style="margin-top:2rem">Promo Video</h2>
+    <video controls preload="none" width="640" height="360" poster="https://picsum.photos/id/180/640/360.jpg">
+      <source src="promo.webm" type="video/webm">
+      <source src="promo.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+            </video>
+
+            <h2>Event Audio</h2>
+
+            <audio controls preload="metadata">
+
+                <source src="event-audio.mp3" type="audio/mpeg">
+
+                Your browser does not support the audio element.
+
+            </audio>
+
+        </section>
+
+        <section id="contact">
+
+            <h2>Contact</h2>
+
+            <p>Email: events@chitkara.edu.in</p>
+
+            <p>Phone: +91 98765 43210</p>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>&copy; 2026 College Annual Fest</p>
+
+    </footer>
+
+</body>
+
